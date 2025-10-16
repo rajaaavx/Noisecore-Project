@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="../asset/Favicon.png" type="image/png" />
+  <title>Noisecore Deals</title>
+  <link rel="stylesheet" href="../CSS/deals.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="navbar">
+    <div class="logo"><a href="../HTML/deals.html"><img src="../asset/LOGO_NOISECORE-removebg-preview.png" alt="Noisecore Logo"></a></div>
+    <div class="nav-links">
+      <a href="../HTML/dashboard.html">HOME</a>
+      <a href="../HTML/about us.html">ABOUT</a>
+      <a href="../HTML/Product.html">PRODUCT</a>
+      <a href="../HTML/deals.html" class="active">DEALS</a>
+    </div>
+    <div class="search-container">
+      <img src="../asset/search icon.png" alt="Search Icon" class="search-icon" id="searchIcon" />
+      <input type="text" placeholder="Search..." class="search-input" id="searchInput" />
+    </div>
+  </div>
+
+  <!-- Membership Banner Section -->
+  <section class="membership-promo">
+    <div class="membership-content">
+      <h2>Noisecore Membership</h2>
+      <p>Join now and get exclusive access to:</p>
+      <ul class="benefits-list">
+        <li><i class="fas fa-check-circle"></i> 20% off all products</li>
+        <li><i class="fas fa-check-circle"></i> Early access to new releases</li>
+        <li><i class="fas fa-check-circle"></i> Free express shipping</li>
+        <li><i class="fas fa-check-circle"></i> Member-only deals</li>
+      </ul>
+      <div class="cta-buttons">
+        <a href="../HTML/membership.html" class="cta-button">Join Now</a>
+        <a href="../HTML/membership.html" class="cta-button secondary">Learn More</a>
+      </div>
+    </div>
+    <div class="membership-image">
+      <img src="../asset/membership banner gene.png" alt="Membership Benefits">
+    </div>
+  </section>
+
+  <!-- Current Deals Section -->
+  <section class="current-deals">
+    <h2 class="section-title">Current Promotions</h2>
+    <div class="deals-filter">
+      <div class="filter-option">
+        <label for="deal-category">Filter by:</label>
+        <select id="deal-category">
+          <option value="all">All Deals</option>
+          <option value="headphones">Headphones</option>
+          <option value="earbuds">Earbuds</option>
+          <option value="speakers">Speakers</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="deals-grid" id="dealsContainer">
+      <!-- di js bg -->
+    </div>
+  </section>
+
+  <!-- Limited Time Offer Section -->
+  <section class="limited-offer">
+    <div class="offer-content">
+      <span class="offer-tag">LIMITED TIME</span>
+      <h2>Flash Sale: 50% Off Select Items</h2>
+      <p>Ends in <span id="countdown">48:00:00</span></p>
+      <a href="../HTML/Product.html" class="cta-button">Shop Now</a>
+    </div>
+  </section>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="../HTML/Product.html">All Products</a></li>
+          <li><a href="../HTML/deals.html">Special Offers</a></li>
+          <li><a href="../HTML/Product.html">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="../HTML/about us.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="../HTML/about us.html">About Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Connect With Us</h3>
+        <div class="social-links">
+          <a href=""><i class="fab fa-instagram"></i></a>
+          <a href=""><i class="fab fa-facebook-f"></i></a>
+          <a href=""><i class="fab fa-twitter"></i></a>
+          <a href=""><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="payment-methods">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-paypal"></i>
+          <i class="fab fa-cc-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Noisecore. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../JS/deals.js"></script>
+  <script src="../JS/search toggle.js"></script>
+</body>
+</html>

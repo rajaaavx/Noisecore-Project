@@ -1,0 +1,450 @@
+/* ===== Base Styles ===== */
+body {
+    margin: 0;
+    padding-top: 90px;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(to bottom, #78909c 0%, #f6f1de 100%);
+    color: #2e3b52;
+  }
+  
+  /* ===== Navbar ===== */
+  .navbar {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #2e3b52;
+    padding: 20px 50px;
+    color: white;
+    z-index: 1000;
+    box-sizing: border-box;
+  }
+  
+  .logo img {
+    height: 50px;
+    width: auto;
+    display: block;
+  }
+  
+  .nav-links {
+    display: flex;
+    gap: 55px; /* Closer spacing for a premium feel */
+  }
+  
+  .nav-links a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: color 0.3s, transform 0.3s;
+    cursor: pointer;
+    letter-spacing: 1px;
+    font-size: 1.1rem;
+  }
+  
+  .nav-links a:hover {
+    color: #AED2FF;
+    transform: scale(1.13);
+  }
+  
+  .search-container {
+    position: relative;
+    display: flex;
+    align-items: center;
+  }
+  
+  .search-icon {
+    width: 24px;
+    height: 24px;
+    cursor: pointer;
+    transition: opacity 0.3s;
+  }
+  
+  .search-input {
+    width: 0;
+    opacity: 0;
+    padding: 5px 10px;
+    font-size: 16px;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+    margin-left: 10px;
+    background-color: #547792;
+    color: white;
+    transition: width 0.4s, opacity 0.4s;
+  }
+  
+  .search-container.active .search-input {
+    width: 180px;
+    opacity: 1;
+  }
+  
+  .search-container.active .search-icon {
+    opacity: 0.5;
+  }
+  /* ===== Membership Promo Section ===== */
+  .membership-promo {
+    display: flex;
+    max-width: 1400px;
+    margin: 30px auto;
+    background-color: #2e3b52;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  }
+  
+  .membership-content {
+    flex: 1;
+    padding: 40px;
+    color: white;
+  }
+  
+  .membership-content h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+  }
+  
+  .benefits-list {
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+  }
+  
+  .benefits-list li {
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+  }
+  
+  .benefits-list i {
+    color: #ffca08;
+    margin-right: 10px;
+  }
+  
+  .cta-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 30px;
+  }
+  
+  .cta-button {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #ffca08;
+    color: #2e3b52;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+  }
+  
+  .cta-button.secondary {
+    background-color: transparent;
+    color: white;
+    border: 2px solid white;
+  }
+  
+  .cta-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  }
+  
+  .membership-image {
+    flex: 1;
+  }
+  
+  .membership-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  
+  /* ===== Current Deals Section ===== */
+  .current-deals {
+    max-width: 1400px;
+    margin: 60px auto;
+    padding: 0 20px;
+  }
+  
+  .section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 40px;
+    position: relative;
+  }
+  
+  .section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 4px;
+    background-color: #ffca08;
+    margin: 15px auto;
+  }
+  
+  .deals-filter {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 30px;
+  }
+  
+  .filter-option {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .filter-option label {
+    font-weight: bold;
+  }
+  
+  .filter-option select {
+    padding: 8px 15px;
+    border-radius: 20px;
+    border: 1px solid #78909c;
+    background-color: white;
+  }
+  
+  .deals-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+  }
+  
+  .deal-card {
+    background-color: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: all 0.3s;
+  }
+  
+  .deal-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+  }
+  
+  .deal-badge {
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    background-color: #ff3d3d;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: bold;
+  }
+  
+  .deal-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    padding: 20px;
+    background-color: #f6f1de;
+  }
+  
+  .deal-info {
+    padding: 20px;
+    position: relative;
+  }
+  
+  .deal-info h3 {
+    margin: 0 0 10px 0;
+    font-size: 1.2rem;
+  }
+  
+  .deal-price {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin: 15px 0;
+  }
+  
+  .current-price {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #2e3b52;
+  }
+  
+  .original-price {
+    font-size: 1rem;
+    color: #78909c;
+    text-decoration: line-through;
+  }
+  
+  .discount {
+    background-color: #ffca08;
+    color: #2e3b52;
+    padding: 3px 10px;
+    border-radius: 15px;
+    font-size: 0.9rem;
+    font-weight: bold;
+  }
+  
+  .deal-button {
+    display: block;
+    width: 100%;
+    padding: 12px;
+    background-color: #2e3b52;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+  }
+  
+  .deal-button:hover {
+    background-color: #3d4d6b;
+  }
+  
+  /* ===== Limited Offer Section ===== */
+  .limited-offer {
+    max-width: 1400px;
+    margin: 60px auto;
+    background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('../asset/flash-sale-bg.jpg') center/cover;
+    border-radius: 20px;
+    padding: 60px;
+    text-align: center;
+    color: white;
+  }
+  
+  .offer-tag {
+    display: inline-block;
+    background-color: #ff3d3d;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-weight: bold;
+    margin-bottom: 15px;
+  }
+  
+  .limited-offer h2 {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+  }
+  
+  #countdown {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #ffca08;
+    display: block;
+    margin: 15px 0;
+  }
+  
+  /* ===== Footer ===== */
+  .main-footer {
+    background-color: #1e2e44;
+    color: white;
+    padding: 60px 20px 20px;
+  }
+  .footer-content {
+    max-width: 1400px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 40px;
+  }
+  .footer-section h3 {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+    position: relative;
+    padding-bottom: 10px;
+    font-weight: 900;
+  }
+  .footer-section h3::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 50px;
+    height: 2px;
+    background-color: #ffca08;
+  }
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  .footer-section li {
+    margin-bottom: 10px;
+  }
+  .footer-section a {
+    color: #c9e9d2;
+    text-decoration: none;
+    transition: color 0.3s;
+  }
+  .footer-section a:hover {
+    color: #ffca08;
+  }
+  .social-links {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+  }
+  .social-links a {
+    color: white;
+    font-size: 1.25rem;
+    transition: color 0.3s;
+  }
+  .social-links a:hover {
+    color: #ffca08;
+  }
+  .payment-methods {
+    display: flex;
+    gap: 15px;
+    font-size: 1.5rem;
+    color: #c9e9d2;
+  }
+  .footer-bottom {
+    text-align: center;
+    padding-top: 40px;
+    margin-top: 40px;
+    border-top: 1px solid rgba(255,255,255,0.13);
+  }
+  
+  /* ===== Responsive Styles ===== */
+  @media (max-width: 1024px) {
+    .membership-promo {
+      flex-direction: column;
+    }
+    
+    .membership-image {
+      order: -1;
+      height: 300px;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    .navbar {
+      flex-direction: column;
+      padding: 16px 15px;
+  }
+    .section-title {
+      font-size: 2rem;
+    }
+    
+    .deals-grid {
+      grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    }
+    
+    .limited-offer {
+      padding: 40px 20px;
+    }
+    
+    .limited-offer h2 {
+      font-size: 2rem;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .membership-content h2 {
+      font-size: 2rem;
+    }
+    
+    .cta-buttons {
+      flex-direction: column;
+    }
+    
+    .deals-grid {
+      grid-template-columns: 1fr;
+    }
+  }

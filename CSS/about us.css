@@ -1,0 +1,599 @@
+/* ===== Base Styles ===== */
+body {
+  margin: 0;
+  padding-top: 90px;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(to bottom, #78909c 0%, #f6f1de 100%);
+  color: #2e3b52;
+}
+
+/* ===== Navbar ===== */
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #2e3b52;
+  padding: 20px 50px;
+  color: white;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+.logo img {
+  height: 50px;
+  width: auto;
+  display: block;
+}
+
+.nav-links {
+  display: flex;
+  gap: 55px; /* Closer spacing for a premium feel */
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: color 0.3s, transform 0.3s;
+  cursor: pointer;
+  letter-spacing: 1px;
+  font-size: 1.1rem;
+}
+
+.nav-links a:hover {
+  color: #AED2FF;
+  transform: scale(1.13);
+}
+
+.search-container {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-icon {
+  width: 24px;
+  height: 24px;
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+
+.search-input {
+  width: 0;
+  opacity: 0;
+  padding: 5px 10px;
+  font-size: 16px;
+  border-radius: 15px;
+  border: none;
+  outline: none;
+  margin-left: 10px;
+  background-color: #547792;
+  color: white;
+  transition: width 0.4s, opacity 0.4s;
+}
+
+.search-container.active .search-input {
+  width: 180px;
+  opacity: 1;
+}
+
+.search-container.active .search-icon {
+  opacity: 0.5;
+}
+
+/* ===== Main Content Styles ===== */
+main {
+    padding: 2rem 1.5rem;
+    max-width: 1200px;
+    margin: 0 auto 3rem;
+}
+
+h1 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 900;
+    font-size: 3rem;
+    color: #2e3b52;
+    text-align: center;
+    margin-bottom: 2rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* ===== HERO SECTION ===== */
+.hero-section {
+    text-align: center;
+    padding: 4rem 1rem 2rem;
+    margin-bottom: 3rem;
+}
+
+.hero-section h1 {
+    font-size: 3.5rem;
+    margin-bottom: 1rem;
+    color: #2e3b52;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    letter-spacing: 2px;
+}
+
+.hero-subtitle {
+    font-size: 1.5rem;
+    color: #547792;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.4;
+}
+
+/* ===== About Sections ===== */
+.about-text {
+    max-width: 800px;
+    margin: 0 auto 3rem;
+    color: #333;
+    font-size: 1.1rem;
+    line-height: 1.7;
+    padding: 0 1rem;
+    text-align: center;
+}
+
+.about-text h2 {
+    font-weight: 700;
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    letter-spacing: 1px;
+    color: #2e3b52;
+    text-transform: uppercase;
+}
+
+/* ===== FEATURES SHOWCASE ===== */
+.features-showcase {
+    text-align: center;
+    margin: 5rem 0;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 0 2rem;
+    margin-top: 3rem;
+}
+
+.feature-card {
+    background: rgba(241, 241, 214, 0.8);
+    border-radius: 15px;
+    padding: 2rem 1.5rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.feature-icon {
+    font-size: 2.5rem;
+    color: #2e3b52;
+    margin-bottom: 1.5rem;
+}
+
+.feature-card h3 {
+    color: #2e3b52;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.feature-card p {
+    color: #555;
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* ===== VALUES SECTION ===== */
+.values-section {
+    text-align: center;
+    margin: 6rem 0;
+}
+
+.values-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 3rem;
+    margin-top: 3rem;
+    padding: 0 2rem;
+}
+
+.value-item {
+    position: relative;
+}
+
+.value-progress {
+    position: relative;
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1.5rem;
+}
+
+.progress-ring-circle {
+    transition: stroke-dashoffset 1.5s ease;
+}
+
+.value-icon {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 2rem;
+    color: #2e3b52;
+}
+
+.value-item h3 {
+    color: #2e3b52;
+    margin-bottom: 0.5rem;
+}
+
+.value-item p {
+    color: #555;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+/* ===== STATS SECTION ===== */
+.stats-section {
+    background: rgba(46, 59, 82, 0.9);
+    color: white;
+    padding: 4rem 1rem;
+    margin: 4rem 0;
+}
+
+.stats-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 3rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.stat-item {
+    text-align: center;
+    min-width: 150px;
+}
+
+.stat-number {
+    font-size: 3.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.stat-label {
+    font-size: 1.1rem;
+    opacity: 0.9;
+}
+
+/* ===== Info Cards Section ===== */
+.info-section {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    margin: 4rem 0;
+    flex-wrap: wrap;
+}
+
+.info-card {
+    background-color: #f1f1d6;
+    padding: 2rem;
+    border-radius: 15px;
+    max-width: 400px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.info-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 25px rgba(0,0,0,0.15);
+}
+
+.info-card h3 {
+    color: #2e3b52;
+    margin-bottom: 1rem;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.info-card p {
+    color: #555;
+    line-height: 1.6;
+    font-size: 1rem;
+}
+
+.achievements-list {
+    list-style: none;
+    padding: 0;
+}
+
+.achievements-list li {
+    margin-bottom: 0.8rem;
+    position: relative;
+    padding-left: 2rem;
+    text-align: left;
+}
+
+.achievements-list i {
+    color: #2e3b52;
+    position: absolute;
+    left: 0;
+    top: 0.2rem;
+}
+
+.cta-button {
+    display: inline-block;
+    background-color: #2e3b52;
+    color: white;
+    padding: 0.8rem 1.5rem;
+    border-radius: 30px;
+    margin-top: 1.5rem;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    text-decoration: none;  
+}
+
+.cta-button a {
+  color: white !important;   
+  text-decoration: none;
+  font-weight: bold;
+  display: block;
+}
+
+.cta-button a:visited {
+  color: white !important; 
+}
+.cta-button:hover {
+    background-color: #3d4d6b;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+
+/* ===== CONTACT SECTION ===== */
+.contact-section {
+    text-align: center;
+    margin: 6rem 0 4rem;
+}
+
+.contact-methods {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-top: 3rem;
+    padding: 0 2rem;
+}
+
+.contact-card {
+    background: rgba(241, 241, 214, 0.8);
+    border-radius: 15px;
+    padding: 2rem;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    color: #333;
+}
+
+.contact-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+}
+
+.contact-icon {
+    font-size: 2.5rem;
+    color: #2e3b52;
+    margin-bottom: 1.5rem;
+}
+
+.contact-card h3 {
+    color: #2e3b52;
+    margin-bottom: 0.5rem;
+}
+
+.contact-card p {
+    color: #555;
+    font-size: 0.95rem;
+}
+
+/* ===== TEAM & STAND FOR (legacy sections, keep for future) ===== */
+.team-showcase {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 3rem 0;
+}
+
+.team-members {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.team-member {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 150px;
+}
+
+.member-icon {
+    width: 100px;
+    height: 100px;
+    background-color: #f1f1d6;
+    border-radius: 50%;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.member-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.stand-for {
+    text-align: center;
+    margin: 4rem 0;
+    padding: 0 1rem;
+}
+
+.stand-for h2 {
+    font-size: 2rem;
+    margin-bottom: 2rem;
+    color: #2e3b52;
+    text-transform: uppercase;
+}
+
+.stand-items {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    margin-bottom: 1.5rem;
+    flex-wrap: wrap;
+}
+
+.stand-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 150px;
+}
+
+.stand-icon {
+    width: 80px;
+    height: 80px;
+    background-color: #f1f1d6;
+    border-radius: 50%;
+    margin-bottom: 0.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
+}
+
+.stand-icon img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ===== Scroll Animation Styles ===== */
+.scroll-item {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    will-change: opacity, transform;
+}
+
+.scroll-item.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.scroll-item.hidden {
+    opacity: 0;
+    transform: translateY(-40px);
+}
+
+/* ===== Responsive Styles ===== */
+@media (min-width: 768px) {
+    h1, .hero-section h1 {
+        font-size: 4rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .navbar {
+      flex-direction: column;
+      padding: 16px 15px;
+  }
+
+    .team-members, .stand-items {
+        gap: 1rem;
+    }
+  
+    .team-member, .stand-item {
+        width: 120px;
+    }
+  
+    .member-icon {
+        width: 80px;
+        height: 80px;
+    }
+  
+    .stand-icon {
+        width: 60px;
+        height: 60px;
+    }
+  
+    .info-section {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+  
+    .info-card {
+        width: 90%;
+        padding: 1.5rem;
+    }
+  
+    h1, .hero-section h1 {
+        font-size: 2.5rem;
+    }
+  
+    .about-text h2 {
+        font-size: 1.5rem;
+    }
+    
+    .navbar {
+        padding: 15px 20px;
+    }
+
+    .values-container {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 2rem;
+    }
+
+    .stat-number {
+        font-size: 2.5rem;
+    }
+
+    .hero-subtitle {
+        font-size: 1.2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .nav-links {
+        gap: 15px;
+        font-size: 0.9rem;
+    }
+
+    .logo img {
+        height: 40px;
+    }
+
+    h1, .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .values-container {
+        grid-template-columns: 1fr;
+    }
+
+    .stat-item {
+        min-width: 120px;
+    }
+}

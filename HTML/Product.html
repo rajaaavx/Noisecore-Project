@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="../asset/Favicon.png" type="image/png" />
+  <title>Noisecore Products</title>
+  <link rel="stylesheet" href="../CSS/product.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="navbar">
+    <div class="logo"><a href="../HTML/Product.html"><img src="../asset/LOGO_NOISECORE-removebg-preview.png" alt="Noisecore Logo"></a></div>
+    <div class="nav-links">
+      <a href="../HTML/dashboard.html">HOME</a>
+      <a href="../HTML/about us.html">ABOUT</a>
+      <a href="../HTML/Product.html">PRODUCT</a>
+      <a href="../HTML/deals.html">DEALS</a>
+    </div>
+    <div class="search-container">
+      <img src="../asset/search icon.png" alt="Search Icon" class="search-icon" id="searchIcon" />
+      <input type="text" placeholder="Search..." class="search-input" id="searchInput" />
+    </div>
+  </div>
+
+  <div class="product-hero">
+    <div class="hero-content">
+      <h1>Premium Audio Products</h1>
+      <p>Experience sound like never before with our cutting-edge technology</p>
+    </div>
+  </div>
+
+  <div class="product-container">
+    <div class="filter-section">
+      <div class="filter-option">
+        <label for="category">Category:</label>
+        <select id="category">
+          <option value="all">All Products</option>
+          <option value="headphones">Headphones</option>
+          <option value="earbuds">Earbuds</option>
+          <option value="speakers">Speakers</option>
+        </select>
+      </div>
+      <div class="filter-option">
+        <label for="sort">Sort By:</label>
+        <select id="sort">
+          <option value="popular">Most Popular</option>
+          <option value="newest">Newest</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+        </select>
+      </div>
+      <button class="filter-button" id="applyFilters">Apply Filters</button>
+    </div>
+
+    <div class="product-grid">
+      <!-- ada di js bg -->
+    </div>
+
+    <div class="pagination">
+      <button id="prevPage" disabled><i class="fas fa-chevron-left"></i></button>
+      <span id="pageIndicator">Page 1 of 3</span>
+      <button id="nextPage"><i class="fas fa-chevron-right"></i></button>
+    </div>
+  </div>
+
+  <div class="features-section">
+    <div class="feature">
+      <i class="fas fa-shipping-fast"></i>
+      <h3>Free Shipping</h3>
+      <p>On all orders over $50</p>
+    </div>
+    <div class="feature">
+      <i class="fas fa-undo-alt"></i>
+      <h3>30-Day Returns</h3>
+      <p>No questions asked</p>
+    </div>
+    <div class="feature">
+      <i class="fas fa-headset"></i>
+      <h3>24/7 Support</h3>
+      <p>Dedicated support</p>
+    </div>
+    <div class="feature">
+      <i class="fas fa-shield-alt"></i>
+      <h3>2-Year Warranty</h3>
+      <p>On all products</p>
+    </div>
+  </div>
+
+  <div class="newsletter-section">
+    <div class="newsletter-content">
+      <h2>Stay Updated</h2>
+      <p>Subscribe to our newsletter for the latest products and exclusive offers</p>
+      <form class="newsletter-form">
+        <input type="text" id="email" name="email" placeholder="Your email address" />
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </div>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="../HTML/Product.html">All Products</a></li>
+          <li><a href="../HTML/deals.html">Special Offers</a></li>
+          <li><a href="../HTML/Product.html">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="../HTML/about us.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="../HTML/about us.html">About Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Connect With Us</h3>
+        <div class="social-links">
+          <a href=""><i class="fab fa-instagram"></i></a>
+          <a href=""><i class="fab fa-facebook-f"></i></a>
+          <a href=""><i class="fab fa-twitter"></i></a>
+          <a href=""><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="payment-methods">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-paypal"></i>
+          <i class="fab fa-cc-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 Noisecore. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../JS/product.js"></script>
+  <script src="../JS/search toggle.js"></script>
+  <script src="../JS/validate.js"></script>
+</body>
+</html>

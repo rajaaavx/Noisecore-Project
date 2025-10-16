@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="icon" href="../asset/Favicon.png" type="image/png" />
+  <title>Premium Membership</title>
+  <link rel="stylesheet" href="../CSS/membership.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+  <div class="navbar">
+    <div class="logo"><a href="../HTML/membership.html"><img src="../asset/LOGO_NOISECORE-removebg-preview.png" alt="NoiseCore Logo"></a></div>
+    <div class="nav-links">
+      <a href="../HTML/dashboard.html">HOME</a>
+      <a href="../HTML/about us.html">ABOUT</a>
+      <a href="../HTML/Product.html">PRODUCT</a>
+      <a href="../HTML/deals.html">DEALS</a>
+    </div>
+    <div class="search-container">
+      <img src="../asset/search icon.png" alt="Search Icon" class="search-icon" id="searchIcon" />
+      <input type="text" placeholder="Search..." class="search-input" id="searchInput" />
+    </div>
+  </div>
+
+  <section class="membership-hero">
+    <div class="hero-content">
+      <h1>Unlock Premium Benefits</h1>
+      <p class="hero-subtitle">Join our VIP membership for exclusive deals and perks</p>
+    </div>
+  </section>
+
+  <div class="benefits-bar">
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-tags"></i></div>
+      <div class="benefit-content">
+        <h3>Exclusive Discounts</h3>
+        <p>Up to 30% off on all products</p>
+      </div>
+    </div>
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-shipping-fast"></i></div>
+      <div class="benefit-content">
+        <h3>Free Shipping</h3>
+        <p>On all orders with membership</p>
+      </div>
+    </div>
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-gift"></i></div>
+      <div class="benefit-content">
+        <h3>Early Access</h3>
+        <p>Be the first to get new products</p>
+      </div>
+    </div>
+    <div class="benefit-item">
+      <div class="benefit-icon"><i class="fas fa-headset"></i></div>
+      <div class="benefit-content">
+        <h3>Priority Support</h3>
+        <p>24/7 dedicated assistance</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="membership-container">
+    <a href="../HTML/dashboard.html">
+      <button class="back-button"><i class="fas fa-arrow-left"></i></button>
+    </a>
+  
+    <div class="vip-icon">
+      <i class="fas fa-crown"></i> VIP MEMBERSHIP
+    </div>
+    <h2 class="section-title">Choose Your Plan</h2>
+    <p class="section-subtitle">Select the package that fits your needs</p>
+  
+    <div class="package-cards">
+      <div class="package silver">
+        <div class="badge">VIP</div>
+        <h3>1 Month</h3>
+        <div class="price">$100.00</div>
+        <ul class="features">
+          <li><i class="fas fa-check"></i> 15% Discount</li>
+          <li><i class="fas fa-check"></i> Free Shipping</li>
+          <li><i class="fas fa-check"></i> Basic Support</li>
+        </ul>
+      </div>
+  
+      <div class="package purple">
+        <div class="badge popular-badge">Most Popular</div>
+        <div class="badge">VIPP</div>
+        <h3>6 Months</h3>
+        <div class="price">$210.00 <span class="save">(Save $90)</span></div>
+        <ul class="features">
+          <li><i class="fas fa-check"></i> 20% Discount</li>
+          <li><i class="fas fa-check"></i> Free Express Shipping</li>
+          <li><i class="fas fa-check"></i> Priority Support</li>
+          <li><i class="fas fa-check"></i> Exclusive Content</li>
+        </ul>
+      </div>
+  
+      <div class="package gold">
+        <div class="badge">VIPPP</div>
+        <h3>12 Months</h3>
+        <div class="price">$350.00 <span class="save">(Save $250)</span></div>
+        <ul class="features">
+          <li><i class="fas fa-check"></i> 30% Discount</li>
+          <li><i class="fas fa-check"></i> Free Worldwide Shipping</li>
+          <li><i class="fas fa-check"></i> 24/7 VIP Support</li>
+          <li><i class="fas fa-check"></i> Early Product Access</li>
+          <li><i class="fas fa-check"></i> Free Gift Package</li>
+        </ul>
+      </div>
+    </div>
+  
+    <form id="membershipForm" class="membership-form" action="../HTML/dashboard.html" method="get">
+      <h3><i class="fas fa-user-plus"></i> Join Membership</h3>
+      
+      <div id="formError" class="form-error"></div>
+    
+      <div class="form-group">
+        <label for="fullName">Full Name</label>
+        <input type="text" id="fullName" name="fullName" placeholder="Your full name"/>
+      </div>
+      
+      <div class="form-group">
+        <label for="email">Email Address</label>
+        <input type="text" id="email" name="email" placeholder="Your email address" />
+      </div>
+      
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Create a password"/>
+      </div>
+
+      <div class="form-group">
+        <label for="gender">Gender</label>
+        <select id="gender" name="gender">
+          <option value="" disabled selected>Select your gender</option>
+          <option value="male">Male</option>
+          <option value="female">Female</option>
+          <option value="other">Other</option>
+          <option value="prefer-not-to-say">Prefer not to say</option>
+        </select>
+      </div>
+    
+      <div class="form-group">
+        <label for="packageSelect">Select Package</label>
+        <select id="packageSelect" name="packageSelect">
+          <option value="" disabled selected>Choose a package</option>
+          <option value="silver">VIP - 1 month - $100.00</option>
+          <option value="purple">VIPP - 6 months - $210.00</option>
+          <option value="gold">VIPPP - 12 months - $350.00</option>
+        </select>
+      </div>
+    
+      <div class="form-group">
+        <label for="paymentMethod">Payment Method</label>
+        <select id="paymentMethod" name="paymentMethod">
+          <option value="" disabled selected>Select payment method</option>
+          <option value="creditCard">Credit Card</option>
+          <option value="paypal">PayPal</option>
+          <option value="bankTransfer">Bank Transfer</option>
+        </select>
+      </div>
+    
+      <button type="submit" class="submit-btn">Join Now <i class="fas fa-arrow-right"></i></button>
+    </form>
+  </section>
+
+  <div class="testimonials">
+    <h2>What Our Members Say</h2>
+    <div class="testimonial-cards">
+      <div class="testimonial">
+        <div class="rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p>"The VIP membership has saved me hundreds on audio gear. Worth every penny!"</p>
+        <div class="author">- Alex M.</div>
+      </div>
+      <div class="testimonial">
+        <div class="rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+        </div>
+        <p>"Early access to new products is amazing. I got the latest headphones before anyone else!"</p>
+        <div class="author">- Sarah J.</div>
+      </div>
+      <div class="testimonial">
+        <div class="rating">
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star"></i>
+          <i class="fas fa-star-half-alt"></i>
+        </div>
+        <p>"The customer support alone makes this membership valuable. Highly recommended!"</p>
+        <div class="author">- Michael T.</div>
+      </div>
+    </div>
+  </div>
+
+  <footer class="main-footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="../HTML/Product.html">All Products</a></li>
+          <li><a href="../HTML/deals.html">Special Offers</a></li>
+          <li><a href="../HTML/Product.html">New Arrivals</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Support</h3>
+        <ul>
+          <li><a href="../HTML/about us.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Company</h3>
+        <ul>
+          <li><a href="../HTML/about us.html">About Us</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h3>Connect With Us</h3>
+        <div class="social-links">
+          <a href="#"><i class="fab fa-instagram"></i></a>
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+        </div>
+        <div class="payment-methods">
+          <i class="fab fa-cc-visa"></i>
+          <i class="fab fa-cc-mastercard"></i>
+          <i class="fab fa-cc-paypal"></i>
+          <i class="fab fa-cc-apple-pay"></i>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2023 Noisecore. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="../JS/search toggle.js"></script>
+  <script src="../JS/container effect.js"></script>
+  <script src="../JS/validate.js"></script>
+  
+</body>
+</html>
